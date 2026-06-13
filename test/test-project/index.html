@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="सूर्यपुरा ग्राम विकास पोर्टल - शिक्षा, किसान, सड़क, पंचायत और डिजिटल पहचान के माध्यम से गांव का विकास" />
+  <title>सूर्यपुरा ग्राम विकास पोर्टल | Suryapura Gram Vikas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">🌅</span>
+        <div class="logo-text">
+          <span class="logo-main">सूर्यपुरा</span>
+          <span class="logo-sub">ग्राम विकास पोर्टल</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">होम</a></li>
+        <li><a href="#schemes" class="nav-link">योजनाएं</a></li>
+        <li><a href="#stats" class="nav-link">उपलब्धियां</a></li>
+        <li><a href="#leader" class="nav-link">नेतृत्व</a></li>
+        <li><a href="#gallery" class="nav-link">गैलरी</a></li>
+        <li><a href="#contact" class="nav-link">संपर्क</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-portal" id="loginBtn">🔐 पोर्टल लॉगिन</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <div class="hero-badge animate-in" style="--delay:0s">
+        <span class="badge-dot"></span>
+        🏆 राजस्थान का नं.1 विकसित ग्राम — 2025
+      </div>
+      <h1 class="hero-title animate-in" style="--delay:0.15s">
+        सूर्यपुरा —<br />
+        <span class="gradient-text">एक नई सुबह</span><br />
+        हर घर के लिए
+      </h1>
+      <p class="hero-desc animate-in" style="--delay:0.3s">
+        शिक्षा, किसान, सड़क, पंचायत और डिजिटल पहचान के माध्यम से<br />
+        हम बना रहे हैं <strong>आत्मनिर्भर भारत का एक आदर्श गांव।</strong>
+      </p>
+      <div class="hero-btns animate-in" style="--delay:0.45s">
+        <a href="#schemes" class="btn-primary" id="exploreBtn">
+          <span>योजनाएं देखें</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#leader" class="btn-outline" id="leaderBtn">हमारा नेतृत्व</a>
+      </div>
+      <div class="hero-quick-stats animate-in" style="--delay:0.6s">
+        <div class="qstat">
+          <span class="qstat-num" data-target="2400">0</span>
+          <span class="qstat-label">परिवार</span>
+        </div>
+        <div class="qstat-divider"></div>
+        <div class="qstat">
+          <span class="qstat-num" data-target="14">0</span>
+          <span class="qstat-label">विकास योजनाएं</span>
+        </div>
+        <div class="qstat-divider"></div>
+        <div class="qstat">
+          <span class="qstat-num" data-target="98">0</span><span class="qstat-pct">%</span>
+          <span class="qstat-label">डिजिटल पहचान</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap animate-in" style="--delay:0.2s">
+      <div class="hero-img-card">
+        <img src="hero_leader.png" alt="सूर्यपुरा के विकास दूत" class="hero-img" id="heroImg" />
+        <div class="hero-img-badge">
+          <span class="badge-icon">⭐</span>
+          <div>
+            <strong>रामसिंह यादव</strong>
+            <small>ग्राम विकास दूत</small>
+          </div>
+        </div>
+        <div class="img-glow"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" id="scrollIndicator">
+      <span>नीचे स्क्रॉल करें</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">📢 ताज़ा समाचार</div>
+    <div class="ticker-track">
+      <div class="ticker-items">
+        🌾 PM किसान योजना — इस माह ₹6,000 जारी &nbsp;|&nbsp;
+        🏫 नई डिजिटल पाठशाला का उद्घाटन 15 जून को &nbsp;|&nbsp;
+        🛣️ मुख्य सड़क चौड़ीकरण कार्य पूर्ण &nbsp;|&nbsp;
+        💧 हर घर नल कनेक्शन 100% पूर्ण &nbsp;|&nbsp;
+        🌞 सोलर पैनल वितरण — 200 परिवारों को लाभ &nbsp;|&nbsp;
+        📱 आधार लिंकिंग कैंप — 20 जून, ग्राम पंचायत भवन &nbsp;|&nbsp;
+        🌾 PM किसान योजना — इस माह ₹6,000 जारी &nbsp;|&nbsp;
+        🏫 नई डिजिटल पाठशाला का उद्घाटन 15 जून को &nbsp;|&nbsp;
+        🛣️ मुख्य सड़क चौड़ीकरण कार्य पूर्ण &nbsp;|&nbsp;
+        💧 हर घर नल कनेक्शन 100% पूर्ण &nbsp;|&nbsp;
+        🌞 सोलर पैनल वितरण — 200 परिवारों को लाभ &nbsp;|&nbsp;
+        📱 आधार लिंकिंग कैंप — 20 जून, ग्राम पंचायत भवन
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCHEMES ===== -->
+  <section class="section schemes-section" id="schemes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">🏛️ सरकारी योजनाएं</span>
+        <h2 class="section-title">विकास की राह — हमारी योजनाएं</h2>
+        <p class="section-sub">सूर्यपुरा में चल रही प्रमुख योजनाएं जो हर परिवार की ज़िंदगी बदल रही हैं</p>
+      </div>
+      <div class="schemes-grid">
+        <div class="scheme-card" id="schemeEducation">
+          <div class="scheme-icon-wrap" style="--clr:#f59e0b">🏫</div>
+          <h3>डिजिटल शिक्षा</h3>
+          <p>स्मार्ट क्लासरूम, टैबलेट वितरण और छात्रवृत्ति के ज़रिए हर बच्चे को गुणवत्तापूर्ण शिक्षा।</p>
+          <div class="scheme-progress">
+            <div class="progress-label"><span>लाभार्थी बच्चे</span><strong>1,240 / 1,300</strong></div>
+            <div class="progress-bar"><div class="progress-fill" style="--w:95%;--clr:#f59e0b"></div></div>
+          </div>
+          <a href="#" class="scheme-link">विवरण देखें →</a>
+        </div>
+
+        <div class="scheme-card featured" id="schemeKisan">
+          <div class="scheme-badge-top">⭐ प्रमुख योजना</div>
+          <div class="scheme-icon-wrap" style="--clr:#22c55e">🌾</div>
+          <h3>किसान समृद्धि</h3>
+          <p>PM किसान, सिंचाई सहायता, मृदा परीक्षण और डिजिटल मंडी से किसानों की आय दोगुनी।</p>
+          <div class="scheme-progress">
+            <div class="progress-label"><span>लाभार्थी किसान</span><strong>840 / 900</strong></div>
+            <div class="progress-bar"><div class="progress-fill" style="--w:93%;--clr:#22c55e"></div></div>
+          </div>
+          <a href="#" class="scheme-link">विवरण देखें →</a>
+        </div>
+
+        <div class="scheme-card" id="schemeSadak">
+          <div class="scheme-icon-wrap" style="--clr:#3b82f6">🛣️</div>
+          <h3>सड़क निर्माण</h3>
+          <p>प्रधानमंत्री ग्राम सड़क योजना के तहत हर टोले को पक्की सड़क से जोड़ा जा रहा है।</p>
+          <div class="scheme-progress">
+            <div class="progress-label"><span>निर्मित सड़क (KM)</span><strong>28 / 32</strong></div>
+            <div class="progress-bar"><div class="progress-fill" style="--w:88%;--clr:#3b82f6"></div></div>
+          </div>
+          <a href="#" class="scheme-link">विवरण देखें →</a>
+        </div>
+
+        <div class="scheme-card" id="schemePanchayat">
+          <div class="scheme-icon-wrap" style="--clr:#8b5cf6">🏛️</div>
+          <h3>ई-पंचायत</h3>
+          <p>ऑनलाइन शिकायत, प्रमाण पत्र और बजट पारदर्शिता — पंचायत अब डिजिटल।</p>
+          <div class="scheme-progress">
+            <div class="progress-label"><span>डिजिटल सेवाएं</span><strong>18 / 20</strong></div>
+            <div class="progress-bar"><div class="progress-fill" style="--w:90%;--clr:#8b5cf6"></div></div>
+          </div>
+          <a href="#" class="scheme-link">विवरण देखें →</a>
+        </div>
+
+        <div class="scheme-card" id="schemeSolar">
+          <div class="scheme-icon-wrap" style="--clr:#f97316">🌞</div>
+          <h3>सोलर ऊर्जा</h3>
+          <p>हर घर सोलर — सौर ऊर्जा से बिजली बिल ज़ीरो और पर्यावरण स्वच्छ।</p>
+          <div class="scheme-progress">
+            <div class="progress-label"><span>घर लाभान्वित</span><strong>1,890 / 2,400</strong></div>
+            <div class="progress-bar"><div class="progress-fill" style="--w:79%;--clr:#f97316"></div></div>
+          </div>
+          <a href="#" class="scheme-link">विवरण देखें →</a>
+        </div>
+
+        <div class="scheme-card" id="schemeDigital">
+          <div class="scheme-icon-wrap" style="--clr:#06b6d4">📱</div>
+          <h3>डिजिटल पहचान</h3>
+          <p>आधार, जन-धन, UPI — हर नागरिक डिजिटल रूप से सशक्त और सरकारी योजनाओं से जुड़ा।</p>
+          <div class="scheme-progress">
+            <div class="progress-label"><span>डिजिटल नागरिक</span><strong>2,350 / 2,400</strong></div>
+            <div class="progress-bar"><div class="progress-fill" style="--w:98%;--clr:#06b6d4"></div></div>
+          </div>
+          <a href="#" class="scheme-link">विवरण देखें →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-section" id="stats">
+    <div class="stats-bg-graphic"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-chip light">📊 हमारी उपलब्धियां</span>
+        <h2 class="section-title">संख्याएं जो बोलती हैं</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item" id="stat1">
+          <div class="stat-icon">🌾</div>
+          <div class="stat-num counter" data-target="840">0</div>
+          <div class="stat-label">किसान लाभान्वित</div>
+        </div>
+        <div class="stat-item" id="stat2">
+          <div class="stat-icon">🏫</div>
+          <div class="stat-num counter" data-target="1240">0</div>
+          <div class="stat-label">विद्यार्थी</div>
+        </div>
+        <div class="stat-item" id="stat3">
+          <div class="stat-icon">🛣️</div>
+          <div class="stat-num counter" data-target="28">0</div>
+          <div class="stat-label">KM पक्की सड़क</div>
+        </div>
+        <div class="stat-item" id="stat4">
+          <div class="stat-icon">💧</div>
+          <div class="stat-num counter" data-target="2400">0</div>
+          <div class="stat-label">नल कनेक्शन</div>
+        </div>
+        <div class="stat-item" id="stat5">
+          <div class="stat-icon">🌞</div>
+          <div class="stat-num counter" data-target="1890">0</div>
+          <div class="stat-label">सोलर घर</div>
+        </div>
+        <div class="stat-item" id="stat6">
+          <div class="stat-icon">📱</div>
+          <div class="stat-num counter" data-target="98">0</div>
+          <div class="stat-label">% डिजिटल पहचान</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADER ===== -->
+  <section class="section leader-section" id="leader">
+    <div class="container">
+      <div class="leader-inner">
+        <div class="leader-visual">
+          <div class="leader-img-wrap">
+            <img src="hero_leader.png" alt="रामसिंह यादव - ग्राम विकास दूत" class="leader-img" />
+            <div class="leader-glow"></div>
+          </div>
+          <div class="leader-achievements">
+            <div class="achievement-pill">🏆 बेस्ट सरपंच 2024</div>
+            <div class="achievement-pill">🌟 राष्ट्रीय सम्मान 2023</div>
+            <div class="achievement-pill">🌿 ग्रीन विलेज अवार्ड</div>
+          </div>
+        </div>
+        <div class="leader-content">
+          <span class="section-chip">👤 नेतृत्व</span>
+          <h2 class="section-title">रामसिंह यादव</h2>
+          <p class="leader-title-text">ग्राम विकास दूत | सरपंच, सूर्यपुरा पंचायत</p>
+          <blockquote class="leader-quote">
+            "जब तक गांव का आखिरी बच्चा शिक्षित नहीं होगा,<br />
+            आखिरी किसान समृद्ध नहीं होगा —<br />
+            तब तक हमारा काम पूरा नहीं होगा।"
+          </blockquote>
+          <p class="leader-bio">
+            15 साल की अनथक मेहनत से रामसिंह यादव ने सूर्यपुरा को एक आदर्श ग्राम बनाया है। 
+            उनके नेतृत्व में गांव ने <strong>100% साक्षरता</strong>, <strong>पूर्ण जल आपूर्ति</strong>, 
+            और <strong>डिजिटल क्रांति</strong> हासिल की है।
+          </p>
+          <div class="leader-timeline">
+            <div class="timeline-item">
+              <span class="tl-year">2010</span>
+              <span class="tl-event">पहली बार सरपंच चुने गए</span>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-year">2015</span>
+              <span class="tl-event">डिजिटल पंचायत पहल शुरू</span>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-year">2020</span>
+              <span class="tl-event">सोलर विलेज परियोजना</span>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-year">2025</span>
+              <span class="tl-event">राजस्थान का नं.1 ग्राम</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary" id="contactLeaderBtn">संदेश भेजें →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL MEDIA POSTS ===== -->
+  <section class="section social-section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">📣 सोशल मीडिया</span>
+        <h2 class="section-title">हमारी आवाज़ — डिजिटल दुनिया में</h2>
+        <p class="section-sub">सूर्यपुरा की कहानी — हर पोस्ट में जीवन बदलने की उम्मीद</p>
+      </div>
+      <div class="social-posts-grid">
+        <!-- Post 1 - Education -->
+        <div class="social-post-card" id="socialPost1">
+          <div class="post-platform"><span class="platform-icon">📸</span> Instagram</div>
+          <div class="post-image-container">
+            <img src="social_post_education.png" alt="शिक्षा सोशल मीडिया पोस्ट" class="post-image" />
+            <div class="post-overlay">
+              <div class="post-text-overlay">
+                <h3>📚 शिक्षा से बदलेगा सूर्यपुरा</h3>
+                <p>हर बच्चे का सपना — डिजिटल क्लासरूम में उड़ान। ✨</p>
+                <div class="post-hashtags">#सूर्यपुरा #डिजिटलशिक्षा #ग्रामविकास #SmartVillage</div>
+              </div>
+            </div>
+          </div>
+          <div class="post-meta">
+            <div class="post-actions">
+              <button class="post-btn" id="likeBtn1">❤️ <span>1.2K</span></button>
+              <button class="post-btn" id="commentBtn1">💬 <span>234</span></button>
+              <button class="post-btn" id="shareBtn1">↗️ <span>567</span></button>
+            </div>
+            <span class="post-date">15 जून 2025</span>
+          </div>
+        </div>
+
+        <!-- Post 2 - Farmer -->
+        <div class="social-post-card" id="socialPost2">
+          <div class="post-platform"><span class="platform-icon">📘</span> Facebook</div>
+          <div class="post-image-container">
+            <img src="social_post_farmer.png" alt="किसान सोशल मीडिया पोस्ट" class="post-image" />
+            <div class="post-overlay">
+              <div class="post-text-overlay">
+                <h3>🌾 किसान की मुस्कान — देश की शान</h3>
+                <p>डिजिटल तकनीक से हमारे अन्नदाता की आय दोगुनी हुई। 🙏</p>
+                <div class="post-hashtags">#किसानसमृद्धि #PMKisan #सूर्यपुरा #DigitalIndia</div>
+              </div>
+            </div>
+          </div>
+          <div class="post-meta">
+            <div class="post-actions">
+              <button class="post-btn" id="likeBtn2">❤️ <span>2.8K</span></button>
+              <button class="post-btn" id="commentBtn2">💬 <span>412</span></button>
+              <button class="post-btn" id="shareBtn2">↗️ <span>890</span></button>
+            </div>
+            <span class="post-date">10 जून 2025</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Village Transformation Banner -->
+      <div class="transformation-banner" id="transformationBanner">
+        <div class="transformation-content">
+          <h3>🏘️ सूर्यपुरा — कल और आज</h3>
+          <p>डिजिटल क्रांति, हरित ऊर्जा और बेहतर बुनियादी ढांचे से बदल रहा है हमारा गांव</p>
+          <a href="#schemes" class="btn-primary">हमारी यात्रा देखें →</a>
+        </div>
+        <div class="transformation-img-wrap">
+          <img src="village_transformation.png" alt="ग्राम परिवर्तन" class="transformation-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOBILE VIEW SECTION ===== -->
+  <section class="section mobile-preview-section" id="mobileView">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-chip">📱 मोबाइल अनुभव</span>
+        <h2 class="section-title">हर हाथ में — ई-पंचायत</h2>
+        <p class="section-sub">अपने स्मार्टफोन से ही करें सरकारी सेवाओं का लाभ</p>
+      </div>
+      <div class="mobile-preview-inner">
+        <div class="phone-mockup" id="phoneMockup">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="app-nav">
+                <span class="app-logo">🌅 सूर्यपुरा</span>
+                <span class="app-menu">☰</span>
+              </div>
+              <div class="app-hero">
+                <div class="app-greeting">नमस्ते, रामलाल जी 🙏</div>
+                <div class="app-status">आपके आवेदन की स्थिति</div>
+                <div class="app-card green">✅ पीएम किसान — अनुमोदित</div>
+                <div class="app-card blue">⏳ सोलर सब्सिडी — प्रक्रियाधीन</div>
+              </div>
+              <div class="app-services">
+                <div class="app-service-title">त्वरित सेवाएं</div>
+                <div class="app-services-grid">
+                  <div class="app-service-item">🏠<small>जन्म प्रमाण</small></div>
+                  <div class="app-service-item">📋<small>राशन कार्ड</small></div>
+                  <div class="app-service-item">💧<small>नल आवेदन</small></div>
+                  <div class="app-service-item">📱<small>आधार लिंक</small></div>
+                </div>
+              </div>
+              <div class="app-alert">📢 नई सूचना: 20 जून — आधार कैंप</div>
+            </div>
+          </div>
+        </div>
+        <div class="mobile-features">
+          <div class="mob-feature">
+            <div class="mob-feature-icon">🔔</div>
+            <div>
+              <strong>तत्काल सूचनाएं</strong>
+              <p>योजना अपडेट और कैंप की जानकारी सीधे फोन पर</p>
+            </div>
+          </div>
+          <div class="mob-feature">
+            <div class="mob-feature-icon">📄</div>
+            <div>
+              <strong>ऑनलाइन दस्तावेज़</strong>
+              <p>जन्म, निवास, जाति प्रमाण पत्र — घर बैठे डाउनलोड</p>
+            </div>
+          </div>
+          <div class="mob-feature">
+            <div class="mob-feature-icon">💰</div>
+            <div>
+              <strong>DBT ट्रैकिंग</strong>
+              <p>सीधे खाते में आने वाली सब्सिडी की रियल-टाइम जानकारी</p>
+            </div>
+          </div>
+          <div class="mob-feature">
+            <div class="mob-feature-icon">🗣️</div>
+            <div>
+              <strong>शिकायत दर्ज करें</strong>
+              <p>किसी भी समस्या की ऑनलाइन शिकायत — 24 घंटे में समाधान</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <span class="section-chip">📞 संपर्क करें</span>
+          <h2 class="section-title">हमसे जुड़ें</h2>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>पता</strong>
+                <p>ग्राम पंचायत भवन, सूर्यपुरा, जयपुर — 302001, राजस्थान</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>हेल्पलाइन</strong>
+                <p>1800-XXX-XXXX (टोल फ्री)</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">⏰</span>
+              <div>
+                <strong>कार्य समय</strong>
+                <p>सोमवार – शनिवार: सुबह 9 – शाम 6</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <strong>ईमेल</strong>
+                <p>suryapura.panchayat@rajgov.in</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>संदेश भेजें</h3>
+          <div class="form-row">
+            <input type="text" id="formName" placeholder="आपका नाम" required />
+            <input type="tel" id="formPhone" placeholder="मोबाइल नंबर" required />
+          </div>
+          <select id="formSubject">
+            <option value="">विषय चुनें</option>
+            <option>किसान योजना</option>
+            <option>शिक्षा सहायता</option>
+            <option>सड़क शिकायत</option>
+            <option>डिजिटल सेवाएं</option>
+            <option>अन्य</option>
+          </select>
+          <textarea id="formMessage" placeholder="अपना संदेश लिखें..." rows="4"></textarea>
+          <button type="submit" class="btn-primary full" id="submitFormBtn">📤 भेजें</button>
+          <div class="form-success" id="formSuccess">✅ संदेश भेज दिया गया! हम 24 घंटे में संपर्क करेंगे।</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">🌅</span>
+          <div class="logo-text">
+            <span class="logo-main">सूर्यपुरा</span>
+            <span class="logo-sub">ग्राम विकास पोर्टल</span>
+          </div>
+        </div>
+        <p class="footer-tagline">"जहाँ सूरज उगे, वहाँ विकास हो"</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" id="fbBtn">📘</a>
+          <a href="#" class="social-btn" id="instaBtn">📸</a>
+          <a href="#" class="social-btn" id="ytBtn">▶️</a>
+          <a href="#" class="social-btn" id="twBtn">🐦</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>योजनाएं</h4>
+          <a href="#">PM किसान</a>
+          <a href="#">डिजिटल शिक्षा</a>
+          <a href="#">सड़क योजना</a>
+          <a href="#">सोलर ऊर्जा</a>
+        </div>
+        <div class="footer-col">
+          <h4>सेवाएं</h4>
+          <a href="#">प्रमाण पत्र</a>
+          <a href="#">आवेदन स्थिति</a>
+          <a href="#">शिकायत</a>
+          <a href="#">RTI</a>
+        </div>
+        <div class="footer-col">
+          <h4>पोर्टल</h4>
+          <a href="#">नागरिक लॉगिन</a>
+          <a href="#">पंचायत लॉगिन</a>
+          <a href="#">डेटा डैशबोर्ड</a>
+          <a href="#">मोबाइल ऐप</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 सूर्यपुरा ग्राम पंचायत | यह एक fictional demo पोर्टल है</p>
+        <p>Designed with ❤️ for Rural India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING CHAT ===== -->
+  <div class="floating-chat" id="floatingChat">
+    <div class="chat-bubble" id="chatBubble">
+      <span>💬</span>
+      <span class="chat-label">सहायता चाहिए?</span>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
